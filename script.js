@@ -9,13 +9,13 @@ function registerStudent(event) {
     let branch = document.getElementById("branch").value;
     let semester = document.getElementById("semester").value;
 
-    if (name.trim() == "" || usn.trim() == "" || email.trim() == "") {
+    if (name.trim() === "" || usn.trim() === "" || email.trim() === "") {
         alert("Please fill all the required fields");
         return;
     }
 
     document.getElementById("result").innerHTML =
-        "Registration Successful!<br>" +
+        "<h3>Student Registered Successfully!</h3>" +
         "Name: " + name + "<br>" +
         "USN: " + usn + "<br>" +
         "Email: " + email + "<br>" +
@@ -23,3 +23,4 @@ function registerStudent(event) {
         "Semester: " + semester;
 }
 
+ 
