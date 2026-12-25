@@ -1,49 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
+
 <head>
-    <link rel="stylesheet" href="style.css">
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
     <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <h1>Student Registration Form</h1>
+<form onsubmit="registerStudent(event)">
 
-    <form>
-        <label>Student Name:</label>
-        <input type="text" placeholder="Enter your name">
-        <br><br>
+    <label>Student Name:</label>
+    <input type="text" id="name" required>
 
-        <label>USN:</label>
-        <input type="text" placeholder="Enter your USN">
-        <br><br>
+    <label>USN:</label>
+    <input type="text" id="usn" required>
 
-        <label>Email:</label>
-        <input type="email" placeholder="Enter your email">
-        <br><br>
+    <label>Email:</label>
+    <input type="email" id="email" required>
 
-        <label>Branch:</label>
-        <select>
-            <option>CSE</option>
-            <option>ISE</option>
-            <option>ECE</option>
-        </select>
-        <br><br>
+    <label>Branch:</label>
+    <select id="branch">
+        <option value="CSE">CSE</option>
+        <option value="ISE">ISE</option>
+        <option value="ECE">ECE</option>
+        <option value="AIML">AIML</option>
+    </select>
 
-        <label>Semester:</label>
-        <select>
-            <option>3rd Semester</option>
-            <option>4th Semester</option>
-            <option>5th Semester</option>
-        </select>
-        <br><br>
+    <label>Semester:</label>
+    <select id="semester">
+        <option value="1st Semester">1st Semester</option>
+        <option value="2nd Semester">2nd Semester</option>
+        <option value="3rd Semester">3rd Semester</option>
+        <option value="4th Semester">4th Semester</option>
+    </select>
 
-        <button type="submit">Register</button>
-    </form>
+    <button type="submit">Register</button>
 
-    <script src="script.js"></script> 
+    <div id="result"></div>
+
+</form>
+
+<script src="script.js"></script>
 </body>
 </html>
